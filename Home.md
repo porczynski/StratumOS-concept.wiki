@@ -13,17 +13,21 @@
 * deeply configuration for developers
 *
 
-┌------┐⁯⁯⁯⁯⁯ ⁯ ⁯ ⁯ ⁯ ┌----┐⁯ ⁯ ⁯ ⁯ ⁯ ┌-------------┐  
-│ User │---│ UI │----│ StratumOS │  
-└------┘⁯ ⁯ ⁯ ⁯ ⁯ └----┘⁯ ⁯ ⁯ ⁯ ⁯ └-------------┘  
+┌―――┐   ┌――┐         ┌―――――┐  
+│ User  │---│  UI   │----│ StratumOS │  
+└⁯―――┘   └――┘⁯ ⁯ ⁯ ⁯ ⁯ └―――――┘  
 
 
 ⭐️ Install  
 
 ⭐️ Setup
 
-
-┌─│┐└┘
-
-
+Space  
+ ┌─│┐└┘  
+Space U+2000 En Quad  
+ ┌─│┐└┘  
+Space U+2006 Six-Per-Em Quad  
+ ┌─│┐└┘  
+Horizontal Bar  
+―
 ### 📚  Copyrights
