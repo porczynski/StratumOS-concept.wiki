@@ -1,2 +1,2 @@
 # :white_check_mark:
-©️ Copyright Visaroy ®️
+:copyright: Copyright Visaroy :registered:
