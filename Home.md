@@ -5,21 +5,21 @@
 
 
 ### ⭐️ Stratum OS is:
-* special purpose Linux machine (eg. to do some automatic tasks) runs 24/7
-* open source with GNU license
-* controlled via Webpage UI, Smartphone and Tablet App,
-* access to Linux machine behind firewall without open ports
-* Plug&Play (ie. runs without complicated setup and installation for standard user)
-* deeply configured for developers
-*
+* a special purpose Linux machine (eg. to do some automatic tasks) runs 24/7,
+* open source with General GNU license,
+* controlled via Internet webpage, smartphone and tablet app,
+* accessed behind firewall without open ports,
+* Plug&Play (ie. runs without complicated setup and installation for standard user),
+* deeply configured for developers,
+* under development Beta version
 
 ### ⭐️ Stratum OS can run:
-* as Virtual Machine appliance (VMware, VirtualBox, Docker Container etc.)
+* as Virtual Machine appliance (VMware, VirtualBox, Docker Container etc.),
 * as machine on dedicated hardware platform (PC, RaspberryPi, headless hardware eg. router)
 *
 
 ### ⭐️ Stratum OS has:
-* own API
+* own API,
 *
 
 ### ⭐️ Main goals
