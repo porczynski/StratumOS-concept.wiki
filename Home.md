@@ -1,16 +1,23 @@
 # Stratum OS
+#### Remote controlled Linux system
 ---
-⭐️ Remote controlled Linux system
 
 ⭐️ Stratum OS is:
-* open source with GNU license
-* controlled via Webpage UI and Smartphone and Tablet App,
 * special purpose Linux machine (eg. to some automatic tasks) runs 24/7
-* machine can be as Virtual Machine (VMware, VirtualBox, Docker Container etc.)
-* machine can be as dedicated hardware platform (PC, RaspberryPi, headless hardware)
+* open source with GNU license
+* controlled via Webpage UI, Smartphone and Tablet App,
 * access to Linux machine behind firewall without open ports
 * Plug&Play (ie. runs without complicated setup and installation for standard user)
-* deeply configuration for developers
+* deeply configured for developers
+*
+
+⭐️ Stratum OS can run:
+* as Virtual Machine appliance (VMware, VirtualBox, Docker Container etc.)
+* as machine on dedicated hardware platform (PC, RaspberryPi, headless hardware eg. router)
+*
+
+⭐️ Stratum OS has:
+* own API
 *
 
 ┌―――┐   ┌――┐         ┌―――――┐  
@@ -22,6 +29,7 @@
 
 ⭐️ Setup
 
+Test
 Space  
  ┌─│┐└┘  
 Space U+2000 En Quad  
