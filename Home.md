@@ -29,5 +29,4 @@ Space U+2000 En Quad
 Space U+2006 Six-Per-Em Quad  
  ┌─│┐└┘  
 Horizontal Bar  
-―
 ### 📚  Copyrights
