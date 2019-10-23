@@ -19,12 +19,12 @@
 *
 
 ### ⭐️ Stratum OS has:
-* own API,
+* own REST API,
 *
 
 ### ⭐️ Main goals
-* clean and simple implementation in main Linux distributions
-* minimalistic code
+* clean and simple implementation in main Linux distributions eg. Ubuntu, Debian, CentOS, Rasbian
+* minimalistic simple code
 * save memory usage
 
 ┌―――┐   ┌――┐         ┌―――――┐  
