@@ -23,16 +23,13 @@
 *
 
 ### ⭐️ Main goals
+* clean and simple implementation in main Linux distributions
 * minimalistic code
 * save memory usage
-
-+++ root  
---- root
 
 ┌―――┐   ┌――┐         ┌―――――┐  
 │ User  │---│  UI   │----│ StratumOS │  
 └⁯―――┘   └――┘⁯ ⁯ ⁯ ⁯ ⁯ └―――――┘  
-
 
 ⭐️ Install  
 
