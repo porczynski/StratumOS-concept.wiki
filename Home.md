@@ -41,14 +41,26 @@
 └⁯―――┘   └――┘⁯ ⁯ ⁯ ⁯ ⁯ └―――――┘  
 
 ⭐️ Installation  
-* Download from website
-* Run
+* Download from [website]
+* Run locally and connect remotely,
 * For more detailed information see the wiki,
 
 ⭐️ Setup
 * Login on website or App,
 * For more detailed information see the wiki,
-*
+*  
+
+⭐️ Genesis
+
+Let's suppose you have some regular online tasks to do. For example, checking some commercial process, running some regular personal or commercial process, checking if specific income has been transferred to your bank, etc.
+In that case you have to login to your device and spend some time to do that tasks. Every day, week, month and so on, and if you have a lot tasks to do , that will take a lot of your time.
+Stratum OS will help to automate boring stuff and you will spend time for more attractive things from life.
+Yes, it is some kind of robot, but in this case, more advanced, more personal and safe to use.
+The benefits are unbelievable.
+You have time to go on green grass and machine will do everything for you.  
+Be free and use your life!
+The machine with Stratum OS installed can be named as "personal assistant".
+That machine can be technically every electronic device with operating system installed. At this time only Linux system is supported.
 
 Test with some lines...
 Space  
