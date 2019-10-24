@@ -18,10 +18,17 @@
 * as machine on dedicated hardware platform (PC i386, ARM, RaspberryPi, headless hardware eg. router)
 *
 
+[StratumOS]: http://stratumos.com
+[website]: http://stratumos.com
+[syntax]: http://stratumos.com
+
 ### ⭐️ Stratum OS has:
-* own REST API,
+* own REST API - Representational State Transfer - Application Programming Interface
 * virtual or real desktop,
-*
+* local CLI - Command Line Interface available locally,
+* remote DOP - Developers Online Platform available on [website]
+* easy devop's [syntax],
+
 
 ### ⭐️ Main goals
 * clean and simple implementation in main Linux distributions eg. Ubuntu, Debian, CentOS, Rasbian
