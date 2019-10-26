@@ -28,7 +28,7 @@
 * own REST API - Representational State Transfer - Application Programming Interface
 * virtual or real desktop,
 * local CLI - Command Line Interface available locally,
-* remote DOP - Developers Online Platform available on [website]
+* remote DOP - Developer's Online Platform available on [website]
 * easy devop's [syntax],
 
 
@@ -47,6 +47,12 @@
 * Run locally and connect remotely,
 * For more detailed information see the wiki,
 
+### Deploy the Stratum OS
+There are a few options for deploying the Stratum OS in your project
+1. As Virtual machine at VirtualBox, VMware, Docker or Kubernetes
+2. As dedicated microcomputer runs with Linux.
+3. As additional instance at existed device with Linux embedded.  
+
 ### ⭐️ Setup
 * Login on website or App,
 * For more detailed information see the wiki,
@@ -54,7 +60,7 @@
 
 ### ⭐️ Genesis
 
-Let's suppose you have some regular online tasks to do. For example, checking some commercial process, running some regular personal or commercial process, checking if specific income has been transferred to your bank, etc.
+Let's suppose you have some regular online tasks to do. For example, checking commercial process, running regular personal process, checking if any specific event has occurred and react with specific action, etc.
 In that case you have to login to your device and spend some time to do that tasks. Every day, week, month and so on, and if you have a lot tasks to do , that will take a lot of your time.  
 [Stratum OS] will help to automate boring stuff and you will spend time for more attractive things from life.
 Yes, it is some kind of robot, but in this case, more advanced, more personal and safe to use.
@@ -66,10 +72,10 @@ The machine with Stratum OS installed can be named as "[personal assistant]".
 That machine can be technically every electronic device with any operating system installed. At this time only Linux system is supported.
 
 ---
-
-### ⭐️ Dev guide
+[Basic Syntax]: /basic-syntax.md
+### ⭐️ Developers guide
 - linux bash CLI
-  - Basic Syntax
+  - [Basic Syntax]
   - Advanced Syntax
   -
 - API
@@ -83,6 +89,61 @@ Space U+2000 En Quad
 Space U+2006 Six-Per-Em Quad  
  ┌─│┐└┘  
 Horizontal Bar  
+
+| Linux Distribution | Platform | Desktop | CLI | API | DOP |
+|---|---|:---:|:---:|:---:|:---:|
+| Debian | VM, i686, x64, RISC | ✔️ | ✔️ | ✔️ | ✔️ |
+| Ubuntu | VM, i686, x64 | ☑️  | ☑️ | ☑️  | ✔️ |
+| Fedora | VM, i686, x64 | ☑️  | ☑️  | ☑️ | ✔️ |
+| Raspbian | ARM | ✔️ | ✔️ | ❌ | ✔️ |
+| Enigma 2 | ARM, MIPS | ☑️  | ☑️  | ❌ | ✔️ |
+| DD-WRT | ARM, MIPS | ☑️  | ☑️  | ❌| ✔️ |
+
+✔️ - ready, ☑️ - under development, ❌ - not available  
+
+## ⭐️ Syntax
+
+#### Simple syntax
+
+``` sh
+stratum place:action --paremeters: 'file'
+```
+
+``` shell
+st place -p # runs on default place, ie. tty1
+#or
+st action -p
+#e.g.
+stratum cron:on --time:1240 'script.sh' # switch cron task at 12:40 every day
+stratum cron:off '/home/user/path/script.sh'
+stratum cron:off # switch off all cron's tasks
+stratum shell --mem:free # return free memory
+stratum db:create 'database_01' # create 'database_01' in default database engine
+```
+
+default parameters in *stratum.json* file
+
+``` json
+{
+ display=":0"
+ db_engine="sqlite3"
+ web_browser="chrome"
+ terminal="xterm"
+ shell="bash"
+ python="2"
+}
+```
+
+#### Advanced syntax
+
+``` sh
+stratum action:place [--paremeter] method d:0 [--paremeters]
+# d:0 - display 0
+#
+```
+``` sh
+st action:place -p d:0
+```
 
 ---
 
