@@ -106,10 +106,11 @@ Horizontal Bar
 #### Simple syntax
 
 ``` sh
-stratum place:action --paremeters: 'file'
+stratum place:action [--paremeters:] ['file']
 ```
 
 ``` shell
+#or
 st place -p # runs on default place, ie. tty1
 #or
 st action -p
@@ -118,7 +119,14 @@ stratum cron:on --time:1240 'script.sh' # switch cron task at 12:40 every day
 stratum cron:off '/home/user/path/script.sh'
 stratum cron:off # switch off all cron's tasks
 stratum shell --mem:free # return free memory
-stratum db:create 'database_01' # create 'database_01' in default database engine
+stratum db:create 'database_01.table1' # create 'database_01' with 'table1' in default database engine
+st db:delete 'database_01.table1'
+st db:insert 'database_01.table1' --data:
+
+stratum aliases: "st" "str" "sos"
+st ...
+str ...
+sos ...
 ```
 
 default parameters in *stratum.json* file
@@ -134,10 +142,20 @@ default parameters in *stratum.json* file
 }
 ```
 
+or *stratum.conf* file
+
+```
+ display=":0"
+ db_engine="sqlite3"
+ web_browser="chrome"
+ terminal="xterm"
+ shell="bash"
+ python="2"
+```
 #### Advanced syntax
 
 ``` sh
-stratum action:place [--paremeter] method d:0 [--paremeters]
+stratum place:action [--paremeter] method d:0 [--paremeters]
 # d:0 - display 0
 #
 ```
