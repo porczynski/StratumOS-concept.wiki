@@ -3,7 +3,7 @@
 ---
 
 StratumOS is an operating system managed thru internet website panel and smartphone App, based on standard Linux Distribution. One of the main goal is that, the StratumOS could be fully automated and independent system but integrated with global network at the same time. It is secure and has fully implemented modern encryption mechanisms.
-The modular StratumOS can be supplemented by adding plugins written in various programming languages, e.g. C, C ++, Python, Perl, Go and others used on Linux platform.
+The modular StratumOS can be supplemented by adding plugins written in various programming languages, e.g. C, C++, Python, Go, Perl and others used on Linux platform.
 Plugins can be written by both beginners and advanced developers.
 
 [Stratum OS]: http://stratumos.com
@@ -112,22 +112,35 @@ Horizontal Bar
 #### Simple syntax
 
 ``` sh
-stratum place:action [--paremeter] ['file']
+stratum [place:action:what] [--parameter:value]
 ```
+
+where *''place''* can be an specific system environment e.g. crontab, shell, xterminal, web_browser,  etc.  
+in other words,
+''stratum'' command runs specific ''action'' in specific ''place''.
 
 ``` bash
 #or
-st place -p # runs on default place, ie. tty1
+st :action [-p] ['/path/file'] # runs on default place, ie. tty1
 #or
-st action -p
-#e.g.
-stratum cron:on --time:1240 'script.sh' # switch cron task at 12:40 every day
-stratum cron:off '/home/user/path/script.sh'
-stratum cron:off # switch off all cron's tasks
-stratum shell --mem:free # return free memory
+st place:action:what [-p] ['/path/file'] ['database.table']
+
+### EXAMPLES ###
+stratum cron:on:/path/script.sh --time:1240 '' # switch cron task at 12:40 every day
+stratum cron:off '/path/script.sh'
+stratum cron:off # switch off all, user's cron tasks
+stratum shell: --mem:free # return free memory, or
+st --mem:free (or st -m:free)
 stratum db:create 'database_01.table1' # create 'database_01' with 'table1' in default database engine
 st db:delete 'database_01.table1'
-st db:insert 'database_01.table1' --data:
+st db:insert 'database_01.table1' --data:SQLsyntax
+
+st browser:open:https://www.stratumos.com
+st xterm:run:htop
+st xterm:clear
+st x:reset
+st openbox:status
+st tint2:refresh
 
 stratum aliases: "st" "str" "sos"
 st ...
@@ -142,9 +155,10 @@ default parameters in *stratum.json* file
  display=":0"
  db_engine="sqlite3"
  web_browser="chrome"
- terminal="xterm"
+ terminal="term"
+ xterminal="xterm"
  shell="bash"
- python="2"
+ python="3.2"
 }
 ```
 
@@ -154,14 +168,16 @@ or *stratum.conf* file
  display=":0"
  db_engine="sqlite3"
  web_browser="chrome"
- terminal="xterm"
+ terminal="term"
+ xterminal="xterm"
  shell="bash"
- python="2"
+ python="3.2"
 ```
 #### Advanced syntax
 
 ``` sh
-stratum place:action [--paremeter] method d:0 [--paremeters]
+stratum [place:action:what] [--paremeter:value] ['/path/file'] ['/path/file2'] d:0 [--paremeter:value]
+# where
 # d:0 - display 0
 #
 ```
