@@ -1,6 +1,10 @@
-# Stratum OS 💻
+# StratumOS 💻
 ### 📱 remote controlled Linux system
 ---
+
+StratumOS is an operating system managed thru internet website panel and smartphone App, based on standard Linux Distribution. One of the main goal is that, the StratumOS could be fully automated and independent system but integrated with global network at the same time. It is secure and has fully implemented modern encryption mechanisms.
+The modular StratumOS can be supplemented by adding plugins written in various programming languages, e.g. C, C ++, Python, Perl, Go and others used on Linux platform.
+Plugins can be written by both beginners and advanced developers.
 
 [Stratum OS]: http://stratumos.com
 [StratumOS]: http://stratumos.com
@@ -8,7 +12,7 @@
 [syntax]: http://stratumos.com
 [personal assistant]: http://stratumos.com
 
-### ⭐️ Stratum OS is:
+### ⭐️ StratumOS is:
 * a special purpose Linux machine (eg. to do some automatic tasks) runs 24/7,
 * safe, ie. all sensitive data are encrypted and stored locally,
 * safe, behind firewall with default SSL and SSH authentication enabled for internet connection,
@@ -19,12 +23,12 @@
 * deeply configured for developers,
 * under development Beta version,
 
-### ⭐️ Stratum OS can run:
+### ⭐️ StratumOS can run:
 * as Virtual Machine appliance (VMware, VirtualBox, Docker Container etc.),
 * as machine on dedicated hardware platform (PC i386, ARM, RaspberryPi, headless hardware eg. router)
 *
 
-### ⭐️ Stratum OS has:
+### ⭐️ StratumOS has:
 * own REST API - Representational State Transfer - Application Programming Interface
 * virtual or real desktop,
 * local CLI - Command Line Interface available locally,
@@ -36,7 +40,9 @@
 * clean and simple implementation in main Linux distributions eg. Ubuntu, Debian, CentOS, Rasbian
 * minimalistic simple code,
 * save storage and operating memory usage,
-*
+* independent,
+* full support for automatic processes
+* full support for high standard encrypted internet connection,
 
 ┌―――┐   ┌――┐         ┌―――――┐  
 │ User  │---│  UI   │----│ StratumOS │  
@@ -47,7 +53,7 @@
 * Run locally and connect remotely,
 * For more detailed information see the wiki,
 
-### Deploy the Stratum OS
+### Deploy the StratumOS
 There are a few options for deploying the Stratum OS in your project
 1. As Virtual machine at VirtualBox, VMware, Docker or Kubernetes
 2. As dedicated microcomputer runs with Linux.
@@ -62,7 +68,7 @@ There are a few options for deploying the Stratum OS in your project
 
 Let's suppose you have some regular online tasks to do. For example, checking commercial process, running regular personal process, checking if any specific event has occurred and react with specific action, etc.
 In that case you have to login to your device and spend some time to do that tasks. Every day, week, month and so on, and if you have a lot tasks to do , that will take a lot of your time.  
-[Stratum OS] will help to automate boring stuff and you will spend time for more attractive things from life.
+[StratumOS] will help to automate boring stuff and you will spend time for more attractive things from life.
 Yes, it is some kind of robot, but in this case, more advanced, more personal and safe to use.
 The benefits are unbelievable.
 You have time to go on green grass and machine will do everything for you.  
@@ -96,7 +102,7 @@ Horizontal Bar
 | Ubuntu | VM, i686, x64 | ☑️  | ☑️ | ☑️  | ✔️ |
 | Fedora | VM, i686, x64 | ☑️  | ☑️  | ☑️ | ✔️ |
 | Raspbian | ARM | ✔️ | ✔️ | ❌ | ✔️ |
-| Enigma 2 | ARM, MIPS | ☑️  | ☑️  | ❌ | ✔️ |
+| Enigma 2 | ARM, MIPS, Cortex | ☑️  | ☑️  | ❌ | ✔️ |
 | DD-WRT | ARM, MIPS | ☑️  | ☑️  | ❌| ✔️ |
 
 ✔️ - ready, ☑️ - under development, ❌ - not available  
@@ -106,7 +112,7 @@ Horizontal Bar
 #### Simple syntax
 
 ``` sh
-stratum place:action [--paremeters:] ['file']
+stratum place:action [--paremeter] ['file']
 ```
 
 ``` shell
