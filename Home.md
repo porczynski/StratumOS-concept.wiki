@@ -115,7 +115,7 @@ Horizontal Bar
 stratum place:action [--paremeter] ['file']
 ```
 
-``` shell
+``` bash
 #or
 st place -p # runs on default place, ie. tty1
 #or
