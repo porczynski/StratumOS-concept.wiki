@@ -176,7 +176,7 @@ or *stratum.conf* file
 #### Advanced syntax
 
 ``` sh
-stratum [place:action:what] [--paremeter:value] ['/path/file'] ['/path/file2'] d:0 [--paremeter:value]
+stratum [place:action:what] [--parameter:value] ['/path/file'] ['/path/file2'] d:0 [--parameter:value]
 # where
 # d:0 - display 0
 #
