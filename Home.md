@@ -5,9 +5,11 @@
 StratumOS is an operating system managed thru internet website panel and smartphone App, based on standard Linux Distribution. One of the main goal is that, the StratumOS could be fully automated and independent system but integrated with global network at the same time. It is secure and has fully implemented modern encryption mechanisms.
 The modular StratumOS can be supplemented by adding plugins written in various programming languages, e.g. C, C++, Python, Go, Perl and others used on Linux platform.
 Plugins can be written by both beginners and advanced developers.
-We follow behind the vision "Amplify the intelligence and impact of every IT professional on the planet".
+We follow behind the vision "Amplify the intelligence and impact of every IT professional on the planet".  
 
-# Table of context
+StratumOS is widely used for build an simple bot doing specific tasks 24 hours 7 days a week, and also to build advanced automatic system with Artificial Inteligence implemented.  
+
+# [Table of content](table-of-content)
 1. [What is StratumOS](#StratumOSis)
 2. What StratumOS can do?
 3. What StratumOS has got?
@@ -236,7 +238,7 @@ st action:place -p d:0
 ```
 
 ---
-[⤴️ back to top](#Table%20of%20context)
+[⤴️ back to top](#table-of-content)
 # Copyrights
 System 66 Int
  📚
