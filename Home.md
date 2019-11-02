@@ -7,15 +7,15 @@ The modular StratumOS can be supplemented by adding plugins written in various p
 Plugins can be written by both beginners and advanced developers.
 We follow behind the vision "Amplify the intelligence and impact of every IT professional on the planet".
 
-List of context
-- StratumOS is
-- StratumOS can do
-- StratumOS has got
-- Main goals
-- installation
-- setup
-- Genesis
-- Developers guide
+Table of context
+1. StratumOS is
+2. StratumOS can do
+3. StratumOS has got
+4. Main goals
+5. installation
+6. setup
+7. Genesis
+8. Developers guide
  - Basic Syntax
  - Avanced syntax
 
