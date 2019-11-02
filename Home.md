@@ -232,7 +232,7 @@ st action:place -p d:0
 ```
 
 ---
-
-# Copyrights #[📚](\Table)
-System 66 International
+[📚 top](\Table of context)
+# Copyrights
+System 66 Int
  📚
