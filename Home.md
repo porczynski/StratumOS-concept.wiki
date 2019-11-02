@@ -7,7 +7,7 @@ The modular StratumOS can be supplemented by adding plugins written in various p
 Plugins can be written by both beginners and advanced developers.
 We follow behind the vision "Amplify the intelligence and impact of every IT professional on the planet".
 
-Table of context
+# Table of context
 1. [What is StratumOS](#StratumOSis)
 2. What StratumOS can do?
 3. What StratumOS has got?
@@ -233,6 +233,6 @@ st action:place -p d:0
 
 ---
 
-# Copyrights
+# Copyrights [top](\Table)
 System 66 International
  📚
