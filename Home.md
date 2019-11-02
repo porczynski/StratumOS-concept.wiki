@@ -142,7 +142,7 @@ st [place:action:what] [-p1:value] [-p2:value] [-pn:value]
 ```
 where *''place''* can be an specific system command or environment e.g. crontab, shell, xterminal, web_browser, service etc.  
 in other words,
-''stratum'' command runs specific ''action'' in specific _"place"_.  
+''stratum'' command runs specific [_action_](#allowed-actions) in specific [_place_](#allowed-places).  
 
 🔣 command _"stratum"_ can use up to 64 [parameters](#allowed-parameters) passed to the _"place"_
 
