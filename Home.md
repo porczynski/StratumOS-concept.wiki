@@ -140,12 +140,12 @@ or alias _"st"_ for _"stratum"_
 ``` sh
 st [place:action:what] [-p1:value] [-p2:value] [-pn:value]
 ```
-where *''place''* can be an specific system command or environment e.g. crontab, shell, xterminal, web_browser, service etc.  
+where [_place_](#️⃣-allowed-places) can be an specific system command or environment e.g. crontab, shell, xterminal, web_browser, service etc.  
 in other words,
 _stratum_ command runs specific [_action_](#️⃣-allowed-actions) in specific [_place_](#️⃣-allowed-places).  
 
-🔣 command _"stratum"_ can use up to 64 [parameters](#allowed-parameters) passed to the _"place"_
-
+🔣 command _"stratum"_ can use up to 64 [parameters](#️⃣-allowed-parameters) passed to the [_place_](#️⃣-allowed-places)  
+🔣 by default, limited allowed [_actions_](#️⃣-allowed-actions) and [_what_](#️⃣-allowed-actions) things passed to the [_place_](#️⃣-allowed-places)
 
 ``` bash
 st :action [-p] ['/path/file'] # runs on default place, ie. tty1
@@ -205,13 +205,18 @@ restart #
 reload #
 ```
 
+###### [#️⃣](#️⃣-allowed-what) Allowed _what_ things
+
+```
+screen
+```
+
 ###### [#️⃣](#️⃣-allowed-parameters) Allowed _parameters_
 
 ```
 --time #e.g. :14:25, default 00:00 UCT
 --date #e.g. :25.10.2019, default _now_
 ```
-
 
 default parameters in *stratum.json* file
 
