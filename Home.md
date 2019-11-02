@@ -132,11 +132,13 @@ stratum cron:off '/path/script.sh' #disable all crontab task with '/path/script.
 stratum cron:off # switch off all, user's cron tasks
 stratum shell: --mem:free # return free memory, or
 st --mem:free (or st -m:free)
-stratum db:create 'database_01.table1' # create 'database_01' with 'table1' in default database engine
+stratum db:create 'database_01.table1' # create 'database_01' with 'table1' in default\
+ database engine
 st db:delete 'database_01.table1'
 st db:insert 'database_01.table1' --data:SQLsyntax
 
-st browser:open:https://www.stratumos.com #opens default web browser in default (or last seen) desktop display and run website
+st browser:open:https://www.stratumos.com #open default web browser in default\
+ (or last seen) desktop display and run website
 st xterm:run:htop
 st xterm:clear
 st x:reset
