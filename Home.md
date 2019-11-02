@@ -205,7 +205,7 @@ restart #
 reload #
 ```
 
-# Allowed [parameters](#allowed-parameters)
+###### Allowed [parameters](#allowed-parameters)
 
 ```
 --time #e.g. :14:25, default 00:00 UCT
