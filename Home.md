@@ -176,7 +176,7 @@ st ...
 str ...
 sos ...
 ```
-###### [#️⃣](#allowed-places) Allowed _places_
+###### [#️⃣](#️⃣-allowed-places) Allowed _places_
 ``` bash
 db #database
 cron #crontab
@@ -189,7 +189,7 @@ x #X server
 tint2 #tint2 bar
 ```
 
-###### [#️⃣](#allowed-actions) Allowed _actions_
+###### [#️⃣](#️⃣-allowed-actions) Allowed _actions_
 
 ``` bash
 on|start|run #
@@ -205,7 +205,7 @@ restart #
 reload #
 ```
 
-###### [#️⃣](#allowed-parameters) Allowed _parameters_
+###### [#️⃣](#️⃣-allowed-parameters) Allowed _parameters_
 
 ```
 --time #e.g. :14:25, default 00:00 UCT
