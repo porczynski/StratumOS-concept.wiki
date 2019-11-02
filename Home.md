@@ -110,7 +110,7 @@ Horizontal Bar
 
 ## ⭐️ Syntax
 
-#### Simple syntax
+#### Basic syntax
 
 ``` sh
 stratum [place:action:what] [--parameter:value]
@@ -128,7 +128,7 @@ st place:action:what [-p] ['/path/file'] ['database.table']
 
 ### EXAMPLES ###
 stratum cron:on:/path/script.sh --time:1240 '' # switch cron task at 12:40 every day
-stratum cron:off '/path/script.sh'
+stratum cron:off '/path/script.sh' #disable all crontab task with '/path/script.sh'
 stratum cron:off # switch off all, user's cron tasks
 stratum shell: --mem:free # return free memory, or
 st --mem:free (or st -m:free)
@@ -136,7 +136,7 @@ stratum db:create 'database_01.table1' # create 'database_01' with 'table1' in d
 st db:delete 'database_01.table1'
 st db:insert 'database_01.table1' --data:SQLsyntax
 
-st browser:open:https://www.stratumos.com
+st browser:open:https://www.stratumos.com #opens default web browser in default (or last seen) desktop display and run website
 st xterm:run:htop
 st xterm:clear
 st x:reset
@@ -147,6 +147,31 @@ stratum aliases: "st" "str" "sos"
 st ...
 str ...
 sos ...
+```
+Allowed *places*:
+``` bash
+db #database
+cron #crontab
+shell #shell
+screen #default screen session
+browser #default web browser
+xterm #default X terminal
+term #default terminal
+```
+
+Allowed *actions*:
+``` bash
+on|start|run #
+off|stop #
+status #
+delete #
+create #
+modify #
+insert #
+refresh #
+reset #
+restart #
+reload #
 ```
 
 default parameters in *stratum.json* file
