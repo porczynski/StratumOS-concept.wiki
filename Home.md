@@ -143,7 +143,7 @@ stratum [where:how:what] [--parameter:value] [--parameter-n:value]
 where *''place''* can be an specific system environment e.g. crontab, shell, xterminal, web_browser, service etc.  
 in other words,
 ''stratum'' command runs specific ''action'' in specific ''place''.  
-🔣 command _stratum_ can use up to 64 [parameters](allowed-parameters)
+🔣 command _stratum_ can use up to 64 [parameters](#allowed-parameters)
 
 
 ``` bash
