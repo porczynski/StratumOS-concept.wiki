@@ -5,6 +5,7 @@
 StratumOS is an operating system managed thru internet website panel and smartphone App, based on standard Linux Distribution. One of the main goal is that, the StratumOS could be fully automated and independent system but integrated with global network at the same time. It is secure and has fully implemented modern encryption mechanisms.
 The modular StratumOS can be supplemented by adding plugins written in various programming languages, e.g. C, C++, Python, Go, Perl and others used on Linux platform.
 Plugins can be written by both beginners and advanced developers.
+We follow behind the vision "Amplify the intelligence and impact of every IT professional on the planet".
 
 [Stratum OS]: http://stratumos.com
 [StratumOS]: http://stratumos.com
@@ -30,8 +31,8 @@ Plugins can be written by both beginners and advanced developers.
 
 ### ⭐️ StratumOS has:
 * own REST API - Representational State Transfer - Application Programming Interface
-* virtual or real desktop,
-* local CLI - Command Line Interface available locally,
+* virtual or real desktop interface,
+* remote CLI - Command Line Interface available locally,
 * remote DOP - Developer's Online Platform available on [website]
 * easy devop's [syntax],
 
