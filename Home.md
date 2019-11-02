@@ -9,8 +9,8 @@ We follow behind the vision "Amplify the intelligence and impact of every IT pro
 
 StratumOS is widely used for build an simple bot doing specific tasks 24 hours 7 days a week, and also to build advanced automatic system with Artificial Inteligence implemented.  
 
-# [Table of content](table-of-content)
-1. [What is StratumOS](#StratumOSis)
+# [Table of content](#table-of-content)
+1. [What is StratumOS](#StratumOS-is)
 2. What StratumOS can do?
 3. What StratumOS has got?
 4. [Main goals](#Main)
@@ -30,7 +30,8 @@ StratumOS is widely used for build an simple bot doing specific tasks 24 hours 7
 [syntax]: http://stratumos.com
 [personal assistant]: http://stratumos.com
 
-### ⭐️ StratumOS is:
+# ⭐️
+# StratumOS is:
 * a special purpose Linux machine (eg. to do some automatic tasks) runs 24/7,
 * safe, ie. all sensitive data are encrypted and stored locally,
 * safe, behind firewall with default SSL and SSH authentication enabled for internet connection,
@@ -225,7 +226,9 @@ or *stratum.conf* file
  shell="bash"
  python="3.2"
 ```
-#### Advanced syntax
+⭐️
+[⤴️ back to top](#table-of-content)
+# Advanced syntax
 
 #
 ``` sh
