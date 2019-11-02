@@ -8,16 +8,19 @@ Plugins can be written by both beginners and advanced developers.
 We follow behind the vision "Amplify the intelligence and impact of every IT professional on the planet".
 
 Table of context
-1. StratumOS is
-2. StratumOS can do
-3. StratumOS has got
-4. Main goals
-5. installation
-6. setup
-7. Genesis
+1. [What is StratumOS](#StratumOSis)
+2. What StratumOS can do?
+3. What StratumOS has got?
+4. [Main goals](#Main)
+5. Installation
+6. Setup
+7.1. Genesis
+  2. Source
 8. Developers guide
  - Basic Syntax
  - Avanced syntax
+9. [Copyrights](#Copyrights)
+10. Many thanks
 
 [Stratum OS]: http://stratumos.com
 [StratumOS]: http://stratumos.com
