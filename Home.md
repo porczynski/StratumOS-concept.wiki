@@ -7,6 +7,18 @@ The modular StratumOS can be supplemented by adding plugins written in various p
 Plugins can be written by both beginners and advanced developers.
 We follow behind the vision "Amplify the intelligence and impact of every IT professional on the planet".
 
+List of context
+- StratumOS is
+- StratumOS can do
+- StratumOS has got
+- Main goals
+- installation
+- setup
+- Genesis
+- Developers guide
+ - Basic Syntax
+ - Avanced syntax
+
 [Stratum OS]: http://stratumos.com
 [StratumOS]: http://stratumos.com
 [website]: http://stratumos.com
@@ -159,9 +171,12 @@ screen #default screen session
 browser #default web browser
 xterm #default X terminal
 term #default terminal
+x #X server
+tint2 #tint2 bar
 ```
 
-Allowed *actions*:
+Allowed _actions_:  
+
 ``` bash
 on|start|run #
 off|stop #
