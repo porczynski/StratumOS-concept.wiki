@@ -233,6 +233,6 @@ st action:place -p d:0
 
 ---
 
-# Copyrights [top](\Table)
+# Copyrights #[📚](\Table)
 System 66 International
  📚
