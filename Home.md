@@ -145,7 +145,9 @@ in other words,
 _stratum_ command runs specific [_action_](#️⃣-allowed-actions) in specific [_place_](#️⃣-allowed-places).  
 
 🔣 command _"stratum"_ can use up to 64 [parameters](#️⃣-allowed-parameters) passed to the [_place_](#️⃣-allowed-places)  
-🔣 by default, limited allowed [_actions_](#️⃣-allowed-actions) and [_what_](#️⃣-allowed-what-thing) things passed to the [_place_](#️⃣-allowed-places)
+🔡 by default, limited allowed [_actions_](#️⃣-allowed-actions) and [_what_](#️⃣-allowed-what-things) things passed to the [_place_](#️⃣-allowed-places)  
+▶️ command _"stratum"_ can be used with just --parameter only, without _place:action:what_ (in this case default _place_, _action_ and _what_ specified in _stratum.conf_ or _stratum.json_ will be used.
+
 
 ``` bash
 st :action [-p] ['/path/file'] # runs on default place, ie. tty1
