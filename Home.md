@@ -233,5 +233,6 @@ st action:place -p d:0
 
 ---
 
-# 📚 Copyrights
+# Copyrights
 System 66 International
+ 📚
