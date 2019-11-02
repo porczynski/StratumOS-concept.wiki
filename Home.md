@@ -136,18 +136,18 @@ Horizontal Bar
 ``` sh
 stratum [place:action:what] [--parameter:value]
 ```
-or
+or alias _"st"_ for _"stratum"_
 ``` sh
-stratum [where:how:what] [--parameter:value] [--parameter-n:value]
+st [place:action:what] [-p1:value] [-p2:value] [-pn:value]
 ```
-where *''place''* can be an specific system environment e.g. crontab, shell, xterminal, web_browser, service etc.  
+where *''place''* can be an specific system command or environment e.g. crontab, shell, xterminal, web_browser, service etc.  
 in other words,
-''stratum'' command runs specific ''action'' in specific ''place''.  
-🔣 command _stratum_ can use up to 64 [parameters](#allowed-parameters)
+''stratum'' command runs specific ''action'' in specific _"place"_.  
+
+🔣 command _"stratum"_ can use up to 64 [parameters](#allowed-parameters) passed to the _"place"_
 
 
 ``` bash
-#or
 st :action [-p] ['/path/file'] # runs on default place, ie. tty1
 #or
 st place:action:what [-p] ['/path/file'] ['database.table']
@@ -176,7 +176,7 @@ st ...
 str ...
 sos ...
 ```
-Allowed *places*:
+###### Allowed _places_[](#places)
 ``` bash
 db #database
 cron #crontab
@@ -189,7 +189,7 @@ x #X server
 tint2 #tint2 bar
 ```
 
-Allowed _actions_:  
+###### Allowed [_actions_](#actions)
 
 ``` bash
 on|start|run #
@@ -205,7 +205,7 @@ restart #
 reload #
 ```
 
-###### Allowed [parameters](#allowed-parameters)
+###### Allowed [_parameters_](#allowed-parameters)
 
 ```
 --time #e.g. :14:25, default 00:00 UCT
