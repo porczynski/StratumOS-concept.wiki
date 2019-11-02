@@ -130,6 +130,10 @@ Horizontal Bar
 ``` sh
 stratum [place:action:what] [--parameter:value]
 ```
+or
+``` sh
+stratum [where:how:what] [--parameter:value]
+```
 
 where *''place''* can be an specific system environment e.g. crontab, shell, xterminal, web_browser,  etc.  
 in other words,
@@ -221,18 +225,18 @@ or *stratum.conf* file
 ```
 #### Advanced syntax
 
+#
 ``` sh
 stratum [place:action:what] [--parameter:value] ['/path/file'] ['/path/file2'] d:0 [--parameter:value]
 # where
 # d:0 - display 0
-#
 ```
 ``` sh
 st action:place -p d:0
 ```
 
 ---
-[📚 top](\Table of context)
+[⤴️ back to top](\Table%20of%20context)
 # Copyrights
 System 66 Int
  📚
