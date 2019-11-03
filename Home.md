@@ -98,13 +98,13 @@ The machine with Stratum OS installed can be named as "[personal assistant]".
 That machine can be technically every electronic device with any operating system installed. At this time only Linux system is supported.
 
 ---
-[Basic Syntax]: /basic-syntax.md
+[Basic Syntax]: #basic-syntax
 
 ⭐️
 # Developers guide
 - linux bash CLI
   - [Basic Syntax]
-  - Advanced Syntax
+  - [Advanced Syntax](advanced-syntax)
   -
 - API
 
@@ -252,16 +252,16 @@ screen # installed program
 ```
 ⭐️
 [🔝 back to top](#table-of-content)
+
 # Advanced syntax
 
-#
 ``` sh
-stratum [place:action:what] [--parameter:value] ['/path/file'] ['/path/file2'] d:0 [--parameter:value]
+stratum [place:action:what] [--parameter:value] ['/path/file'] ['/path/file2'] [--parameter:value] :99
 # where
-# d:0 - display 0
+# :99 - display 99
 ```
 ``` sh
-st action:place -p d:0
+st action:place -p :99
 ```
 
 ---
