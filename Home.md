@@ -68,10 +68,10 @@ StratumOS is widely used for build an simple bot doing specific tasks 24 hours 7
 * full support for automatic processes
 * full support for high standard encrypted internet connection,
 
-|User|--->|StratumOS|--->|Linux|
-|---| |----|||
-|---||---|||
-|---||---|||
+| User | ---> | StratumOS | ---> | Linux |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 
 
 
