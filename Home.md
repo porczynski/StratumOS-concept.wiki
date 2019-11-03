@@ -1,6 +1,10 @@
-# StratumOS 💻
-### 📱 remote controlled Linux system
----
+# 💻 StratumOS
+### 📱 remote controlled Linux system  
+---  
+This repository includes a shell scripts for executing the bulk of the configuration process.
+
+---  
+
 
 StratumOS is an operating system managed thru internet website panel and smartphone App, based on standard Linux Distribution. One of the main goal is that, the StratumOS could be fully automated and independent system but integrated with global network at the same time. It is secure and has fully implemented modern encryption mechanisms.
 The modular StratumOS can be supplemented by adding plugins written in various programming languages, e.g. C, C++, Python, Go, Perl and others used on Linux platform.
@@ -117,12 +121,6 @@ Space U+2000 En Quad
 Space U+2006 Six-Per-Em Quad  
  ┌  ─│┐└┘  
 Horizontal Bar  
-
-<style>
-table {
-    width:100%;
-}
-</style>
 
 | Linux Distribution | Platform | Desktop | CLI | API | DOP |
 |---|---|:---:|:---:|:---:|:---:|
