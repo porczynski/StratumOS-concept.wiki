@@ -1,5 +1,5 @@
-# 💻 StratumOS
-### 📱 remote controlled Linux system  
+# 💻 this is old page
+### go to [StratumOS](github.com/StratumOS/StratumOS) page
 ---  
 This repository includes a shell scripts for executing the bulk of the configuration process.
 
